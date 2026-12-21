@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://phajy.github.io/people.html</loc>
-    <lastmod>2026-12-15T01:27:11.576Z</lastmod>
-  </url>
-  <url>
-    <loc>https://phajy.github.io/news/index.html</loc>
-    <lastmod>2026-12-15T01:27:11.576Z</lastmod>
-  </url>
-  <url>
-    <loc>https://phajy.github.io/news/welcome-yimin-huang/index.html</loc>
-    <lastmod>2026-12-15T01:27:11.576Z</lastmod>
-  </url>
-  <url>
     <loc>https://phajy.github.io/publications.html</loc>
-    <lastmod>2026-12-15T01:27:11.576Z</lastmod>
-  </url>
-  <url>
-    <loc>https://phajy.github.io/about.html</loc>
-    <lastmod>2026-12-15T01:27:11.571Z</lastmod>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
   </url>
   <url>
     <loc>https://phajy.github.io/index.html</loc>
-    <lastmod>2026-12-15T01:27:11.575Z</lastmod>
-  </url>
-  <url>
-    <loc>https://phajy.github.io/news/quarto-lecture-notes/index.html</loc>
-    <lastmod>2026-12-15T01:27:11.576Z</lastmod>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
   </url>
   <url>
     <loc>https://phajy.github.io/news/fergus-thesis-prize/index.html</loc>
-    <lastmod>2026-12-15T01:27:11.576Z</lastmod>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
+  </url>
+  <url>
+    <loc>https://phajy.github.io/news/quarto-lecture-notes/index.html</loc>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
+  </url>
+  <url>
+    <loc>https://phajy.github.io/news/welcome-yimin-huang/index.html</loc>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
+  </url>
+  <url>
+    <loc>https://phajy.github.io/news/index.html</loc>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
+  </url>
+  <url>
+    <loc>https://phajy.github.io/about.html</loc>
+    <lastmod>2026-12-21T15:00:31.820Z</lastmod>
+  </url>
+  <url>
+    <loc>https://phajy.github.io/people.html</loc>
+    <lastmod>2026-12-21T15:00:31.823Z</lastmod>
   </url>
 </urlset>
